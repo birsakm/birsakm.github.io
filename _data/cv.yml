@@ -1,0 +1,65 @@
+cv:
+  name: Michael Birsak
+  label: Research Scientist
+  email: michael.birsak@kaust.edu.sa
+
+  social_networks:
+    - network: X
+      username: michael_birsak
+    - network: GitHub
+      username: birsakm
+    - network: LinkedIn
+      username: michael-birsak
+
+  sections:
+    Experience:
+      - company: King Abdullah University of Science and Technology (KAUST)
+        position: Research Scientist
+        location: Thuwal, Saudi Arabia
+        url: https://www.kaust.edu.sa
+        start_date: 2022
+        end_date: present
+        summary: >
+          Center of Excellence for Generative AI, CEMSE Division.
+          Research in deep learning, generative modeling, and spatial reasoning in LLMs.
+          Group of Prof. Peter Wonka.
+
+      - company: King Abdullah University of Science and Technology (KAUST)
+        position: Postdoctoral Fellow
+        location: Thuwal, Saudi Arabia
+        url: https://www.kaust.edu.sa
+        start_date: 2019
+        end_date: 2022
+
+    Education:
+      - institution: TU Wien
+        location: Vienna, Austria
+        url: https://www.tuwien.at
+        area: Computer Science
+        studyType: Ph.D.
+        start_date: 2012
+        end_date: 2018
+        highlights:
+          - Supervised by Prof. Michael Wimmer
+
+      - institution: TU Wien
+        location: Vienna, Austria
+        url: https://www.tuwien.at
+        area: Computer Science
+        studyType: Dipl.-Ing. (M.Sc.)
+        start_date: 2009
+        end_date: 2012
+
+      - institution: TU Wien
+        location: Vienna, Austria
+        url: https://www.tuwien.at
+        area: Computer Science
+        studyType: B.Sc.
+        start_date: 2005
+        end_date: 2009
+
+    Awards:
+      - title: Best Paper Honorable Mention
+        date: 2018
+        awarder: Pacific Graphics
+        summary: Awarded for "Sit & Relax — Interactive Design of Body-Supporting Surfaces"
